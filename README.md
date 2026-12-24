@@ -56,3 +56,7 @@ See [local infrastructure guide](docs/local-infrastructure.md). No AWS account i
 ## Local AI and RAG (optional)
 
 See [AI guide](docs/local-ai.md) for Ollama setup, model downloads and API usage. The `ai` profile uses real local inference; no AWS credentials are needed. CI uses test doubles, not live model downloads.
+
+## Agent workflow and MCP
+
+See [agent workflow](docs/agents.md) for the bounded supervisor and optional synthetic-policy MCP server.
