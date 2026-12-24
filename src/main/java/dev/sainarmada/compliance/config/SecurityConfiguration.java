@@ -18,6 +18,7 @@ public class SecurityConfiguration {
             .authorizeHttpRequests(a -> a.requestMatchers("/actuator/health").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/v1/cases","/api/v1/cases/**").hasAuthority("SCOPE_cases.read")
                 .requestMatchers(HttpMethod.POST,"/api/v1/cases").hasAuthority("SCOPE_cases.write")
+                .requestMatchers(HttpMethod.POST,"/api/v1/ai/**").hasAuthority("SCOPE_cases.read")
                 .anyRequest().denyAll())
             .oauth2ResourceServer(o -> o.jwt(j -> {})).build();
     }
