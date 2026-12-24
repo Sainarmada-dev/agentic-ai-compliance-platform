@@ -4,7 +4,7 @@
 
 A Java 21 and Spring Boot portfolio project for synthetic onboarding, explainable risk assessment and a future agentic AI compliance workflow.
 
-**Phase 1:** deterministic scoring and REST APIs. Spring AI, MCP, RAG, AWS, authentication and persistence are planned, not implemented. This is an educational prototype, not regulatory AML/KYC screening. Use synthetic data only.
+**Phase 1:** deterministic scoring and REST APIs. Spring AI, MCP, RAG, AWS are planned, not implemented. Optional local infrastructure profile adds MongoDB, Kafka and OIDC. This is an educational prototype, not regulatory AML/KYC screening. Use synthetic data only.
 
 ## Run locally
 
@@ -40,10 +40,15 @@ flowchart LR
 ## Roadmap
 
 - [x] REST foundation, synthetic scoring, unit and API tests, Docker and CI configuration.
-- [ ] Persistence, OIDC/RBAC and audit logs.
-- [ ] Spring AI, Ollama and AWS Bedrock adapters.
+- [x] Optional MongoDB persistence, Kafka event publishing and OIDC/RBAC configuration.
+- [ ] Durable audit logs and transactional outbox.
+- [ ] Spring AI and Ollama; optional AWS Bedrock adapter.
 - [ ] RAG with cited synthetic policies.
 - [ ] MCP tools and supervisor/specialized agents.
 - [ ] Prompt evaluation, reporting, Kafka, observability and Terraform.
 
 See [architecture](docs/architecture.md). Never use real customer or employer data. No automated approval or regulatory accuracy is claimed.
+
+## Local infrastructure profile
+
+See [local infrastructure guide](docs/local-infrastructure.md). No AWS account is required.
