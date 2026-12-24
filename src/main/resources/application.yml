@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: agentic-ai-compliance-platform
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+server:
+  port: 8080
