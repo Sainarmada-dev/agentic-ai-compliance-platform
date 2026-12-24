@@ -52,3 +52,7 @@ See [architecture](docs/architecture.md). Never use real customer or employer da
 ## Local infrastructure profile
 
 See [local infrastructure guide](docs/local-infrastructure.md). No AWS account is required.
+
+## Local AI and RAG (optional)
+
+See [AI guide](docs/local-ai.md) for Ollama setup, model downloads and API usage. The `ai` profile uses real local inference; no AWS credentials are needed. CI uses test doubles, not live model downloads.
