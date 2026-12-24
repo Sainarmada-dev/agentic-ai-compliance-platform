@@ -1,5 +1,8 @@
 spring:
   ai:
+    mcp:
+      server:
+        enabled: false
     model:
       chat: none
       embedding: none

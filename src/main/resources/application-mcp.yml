@@ -1,0 +1,10 @@
+spring:
+  ai:
+    mcp:
+      server:
+        enabled: true
+        name: synthetic-compliance-policy
+        version: 0.1.0
+        type: SYNC
+server:
+  address: 127.0.0.1
