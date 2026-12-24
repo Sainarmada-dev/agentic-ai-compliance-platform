@@ -60,3 +60,7 @@ See [AI guide](docs/local-ai.md) for Ollama setup, model downloads and API usage
 ## Agent workflow and MCP
 
 See [agent workflow](docs/agents.md) for the bounded supervisor and optional synthetic-policy MCP server.
+
+## Portfolio demo
+
+See [portfolio guide](docs/portfolio.md) for governance, dashboard and metrics. No AWS account is needed. All records and policies are synthetic.

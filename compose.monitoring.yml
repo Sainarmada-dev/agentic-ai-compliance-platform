@@ -1,0 +1,12 @@
+services:
+  prometheus:
+    image: prom/prometheus:v3.3.0
+    ports: ["127.0.0.1:9090:9090"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: ["./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+  grafana:
+    image: grafana/grafana:11.6.0
+    ports: ["127.0.0.1:3001:3000"]
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Set local Grafana password}
+    volumes: ["./monitoring/datasource.yml:/etc/grafana/provisioning/datasources/prometheus.yml:ro"]
